@@ -2,12 +2,12 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>读书 on 無聊的個人分享</title>
-    <link>https://zoroqi.github.io/readbook/</link>
+    <link>https://zoroqi.github.io/blog/readbook/</link>
     <description>Recent content in 读书 on 無聊的個人分享</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-CN</language>
     <copyright>© 2026 zoroqi</copyright>
-    <atom:link href="https://zoroqi.github.io/readbook/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://zoroqi.github.io/blog/readbook/index.xml" rel="self" type="application/rss+xml" />
     
   </channel>
 </rss>
