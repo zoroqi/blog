@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ai on 無聊的個人分享</title>
+    <link>https://zoroqi.github.io/blog/tags/ai/</link>
+    <description>Recent content in Ai on 無聊的個人分享</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-CN</language>
+    <copyright>© 2026 本网站内容采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 协议自由分享</copyright>
+    <lastBuildDate>Wed, 01 Jul 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://zoroqi.github.io/blog/tags/ai/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>心盲症与 LLMs 的思考类比</title>
+      <link>https://zoroqi.github.io/blog/posts/2026/07/20261209170709/</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://zoroqi.github.io/blog/posts/2026/07/20261209170709/</guid>
+      <description>这是睡前的一个无意中的想法扩展，关于心盲症（Aphantasia）和 LLMs（大语言模型）之间的相&amp;hellip;</description>
+      
+    </item>
+    
+    <item>
+      <title>AI 可能是一个针对人自身的 DDOS 工具</title>
+      <link>https://zoroqi.github.io/blog/posts/2023/06/20261209170236/</link>
+      <pubDate>Sun, 25 Jun 2023 00:00:00 +0000</pubDate>
+      
+      <guid>https://zoroqi.github.io/blog/posts/2023/06/20261209170236/</guid>
+      <description>看到一个新闻“Lawyer Who Used ChatGPT Faces Penalty for M&amp;hellip;</description>
+      
+    </item>
+    
+  </channel>
+</rss>
