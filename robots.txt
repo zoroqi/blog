@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zoroqi.github.io/blog/sitemap.xml
