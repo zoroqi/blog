@@ -7,7 +7,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-CN</language>
     <copyright>© 2026 本网站内容采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 协议自由分享</copyright>
-    <lastBuildDate>Wed, 01 Jul 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://zoroqi.github.io/blog/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://zoroqi.github.io/blog/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>关于尼卡果实公开顺序的随想</title>
+      <link>https://zoroqi.github.io/blog/posts/2026/11/20261212214333/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://zoroqi.github.io/blog/posts/2026/11/20261212214333/</guid>
+      <description>这是一篇记录《海贼王》剧情设定的短文。 从我个人感受来说，《海贼王》有段剧情需要做一次调整，或者说我&amp;hellip;</description>
+      
+    </item>
     
     <item>
       <title>心盲症与 LLMs 的思考类比</title>
@@ -16,6 +26,16 @@
       
       <guid>https://zoroqi.github.io/blog/posts/2026/07/20261209170709/</guid>
       <description>这是睡前的一个无意中的想法扩展，关于心盲症（Aphantasia）和 LLMs（大语言模型）之间的相&amp;hellip;</description>
+      
+    </item>
+    
+    <item>
+      <title>AI 自动化和御剑之间的关系</title>
+      <link>https://zoroqi.github.io/blog/posts/2025/11/20261212212450/</link>
+      <pubDate>Sun, 16 Nov 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://zoroqi.github.io/blog/posts/2025/11/20261212212450/</guid>
+      <description>这是在看朋友刷视频时偶然想到的一个内容。在那些修仙的大神或是类似风格的作品中，在电视剧或动画的表现里&amp;hellip;</description>
       
     </item>
     
@@ -106,6 +126,16 @@
       
       <guid>https://zoroqi.github.io/blog/posts/2023/06/20261209170236/</guid>
       <description>看到一个新闻“Lawyer Who Used ChatGPT Faces Penalty for M&amp;hellip;</description>
+      
+    </item>
+    
+    <item>
+      <title>架构是面向未来的赌博</title>
+      <link>https://zoroqi.github.io/blog/posts/2023/01/20261212212616/</link>
+      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
+      
+      <guid>https://zoroqi.github.io/blog/posts/2023/01/20261212212616/</guid>
+      <description>任何架构都有一定“赌”的成分，因为架构的重要目的之一是为了解决一定的未来需求，既然是解决不确定的未来&amp;hellip;</description>
       
     </item>
     

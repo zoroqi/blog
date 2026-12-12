@@ -4,15 +4,25 @@
 
   <url>
     <loc>https://zoroqi.github.io/blog/</loc>
-    <lastmod>2026-07-01T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-19T00:00:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://zoroqi.github.io/blog/posts/2026/11/20261212214333/</loc>
+    <lastmod>2026-11-19T00:00:00+00:00</lastmod>
+    <priority>0</priority>
   </url>
   <url>
     <loc>https://zoroqi.github.io/blog/posts/</loc>
-    <lastmod>2026-07-01T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-19T00:00:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://zoroqi.github.io/blog/posts/2026/07/20261209170709/</loc>
     <lastmod>2026-07-01T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  <url>
+    <loc>https://zoroqi.github.io/blog/posts/2025/11/20261212212450/</loc>
+    <lastmod>2025-11-16T00:00:00+00:00</lastmod>
     <priority>0</priority>
   </url>
   <url>
@@ -58,6 +68,11 @@
   <url>
     <loc>https://zoroqi.github.io/blog/posts/2023/06/20261209170236/</loc>
     <lastmod>2023-06-25T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  <url>
+    <loc>https://zoroqi.github.io/blog/posts/2023/01/20261212212616/</loc>
+    <lastmod>2023-01-01T00:00:00+00:00</lastmod>
     <priority>0</priority>
   </url>
   <url>

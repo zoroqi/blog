@@ -7,10 +7,20 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-CN</language>
     <copyright>© 2026 本网站内容采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 协议自由分享</copyright>
-    <lastBuildDate>Wed, 01 Jul 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://zoroqi.github.io/blog/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://zoroqi.github.io/blog/tags/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
-      <title>Ai</title>
+      <title>海贼王</title>
+      <link>https://zoroqi.github.io/blog/tags/%E6%B5%B7%E8%B4%BC%E7%8E%8B/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://zoroqi.github.io/blog/tags/%E6%B5%B7%E8%B4%BC%E7%8E%8B/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>AI</title>
       <link>https://zoroqi.github.io/blog/tags/ai/</link>
       <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
       
@@ -25,16 +35,6 @@
       <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
       
       <guid>https://zoroqi.github.io/blog/tags/%E5%BF%83%E7%9B%B2%E7%97%87/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>海贼王</title>
-      <link>https://zoroqi.github.io/blog/tags/%E6%B5%B7%E8%B4%BC%E7%8E%8B/</link>
-      <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
-      
-      <guid>https://zoroqi.github.io/blog/tags/%E6%B5%B7%E8%B4%BC%E7%8E%8B/</guid>
       <description></description>
       
     </item>
@@ -55,6 +55,16 @@
       <pubDate>Fri, 24 Jan 2025 00:00:00 +0000</pubDate>
       
       <guid>https://zoroqi.github.io/blog/tags/%E4%B8%AD%E5%9B%BD/%E6%B8%85%E6%9C%9D/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>架构</title>
+      <link>https://zoroqi.github.io/blog/tags/%E6%9E%B6%E6%9E%84/</link>
+      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
+      
+      <guid>https://zoroqi.github.io/blog/tags/%E6%9E%B6%E6%9E%84/</guid>
       <description></description>
       
     </item>
